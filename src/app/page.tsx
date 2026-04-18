@@ -99,6 +99,9 @@ export default function LandingPage() {
           id: "6",          brand: "Signature",          name: "Sea Salt Bark",          price: "$14",          rating: 5,
           reviewCount: "112",          imageSrc: "http://img.b2bpic.net/free-photo/front-view-delicious-food-concept_23-2148510917.jpg"},
       ]}
+      buttons={[
+        { text: "View All Products", href: "/shop" }
+      ]}
       title="Signature Collections"
       description="Explore our curated range of artisanal delights, from rich dark pralines to velvety milk ganaches."
     />
